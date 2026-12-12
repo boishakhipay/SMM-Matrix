@@ -3,8 +3,7 @@
 1. **Create the folder** `app/Services/Gateway/boishakhipay`
 2. **Upload** `Payment.php` into it (path: `app/Services/Gateway/boishakhipay/Payment.php`).
 3. **Import** `database.sql` in phpMyAdmin on the SMM Matrix database (creates gateway `id = 61`, code `boishakhipay`). If id 61 is already used, change it first.
-4. **Logo:** upload `gateway-image/boishakhipay.png` to the same folder where your other gateway images live (the SQL points to `gateway/boishakhipay.png`), or set another logo from the gateway edit page.
-5. Admin panel → Payment Gateways → **BoishakhiPay** → set **API Key** and **API URL**, enable it, adjust the BDT conversion rate / limits / charges.
+4. Admin panel → Payment Gateways → **BoishakhiPay** → set **API Key** and **API URL**, enable it, adjust the BDT conversion rate / limits / charges.
 
 | Parameter | Value |
 |---|---|
